@@ -1,16 +1,13 @@
-# React + Vite
+# React Context API: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What problem does the Context API solve?
 
-Currently, two official plugins are available:
+Context lets a component make a value available to a subtree without passing it through every intermediate component as props. It is useful for data shared across many levels.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. When should Context be used?
 
-## React Compiler
+Context is appropriate for values needed by many components, such as a theme or locale. For data used by only a small part of a tree, ordinary props are often simpler and more explicit.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. What causes context consumers to re-render?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Consumers can re-render when the value provided by their nearest matching provider changes. Keeping provider values stable when appropriate can avoid updates that are not needed.

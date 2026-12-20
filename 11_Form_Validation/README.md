@@ -1,16 +1,13 @@
-# React + Vite
+# Form Validation: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What is the difference between client-side and server-side validation?
 
-Currently, two official plugins are available:
+Client-side validation gives users quick feedback in the browser. Server-side validation checks submitted data in a trusted environment and is essential because client-side checks can be bypassed.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. What is the difference between validation and sanitization?
 
-## React Compiler
+Validation checks whether input meets expected rules. Sanitization transforms or removes unwanted input; it does not replace validation or safe output handling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. When should validation errors be shown?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Errors should be clear, associated with the relevant fields, and shown at a useful time, such as after a field is touched or a submission is attempted. This helps users correct issues without unnecessary interruption.

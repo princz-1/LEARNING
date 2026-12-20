@@ -1,16 +1,13 @@
-# React + Vite
+# Theme State: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What is a UI theme?
 
-Currently, two official plugins are available:
+A UI theme is a coordinated set of visual choices, such as colors, typography, and spacing, applied consistently across an interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. What is the difference between theme state and theme styling?
 
-## React Compiler
+Theme state represents the currently selected theme or preference. Theme styling defines the visual rules used to render the interface for that choice.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. Why should a theme preference persist?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Persisting a user's theme preference can keep the interface consistent between visits. A robust design can also respect the operating system preference and allow the user to override it.

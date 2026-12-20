@@ -1,16 +1,13 @@
-# React + Vite
+# React useState: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What is the purpose of the useState Hook?
 
-Currently, two official plugins are available:
+`useState` lets a functional component retain data between renders. Updating that state schedules a render so the UI can reflect the new value.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Why should state not be mutated directly?
 
-## React Compiler
+React relies on state updates to determine when the UI may need rendering. Direct mutation can bypass that update process and lead to stale or inconsistent output.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. What does a state setter return or do?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The setter requests a state update and causes React to render with the updated state. The update may be scheduled rather than applied immediately in the current statement.

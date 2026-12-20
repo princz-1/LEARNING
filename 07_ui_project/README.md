@@ -1,15 +1,13 @@
-# UI Project
+# User Interface Design: Interview Questions
 
-## Run locally
+## 1. What makes a user interface usable?
 
-From the repository root in PowerShell, run:
+A usable interface is understandable, predictable, and efficient for its intended users. Clear hierarchy, consistent patterns, and helpful feedback reduce the effort required to complete tasks.
 
-```powershell
-cd .\07_ui_project
-npm install
-npm run dev
-```
+## 2. Why is visual hierarchy important?
 
-Open the local URL printed by Vite (usually `http://localhost:5173/`).
+Visual hierarchy guides attention by making the relative importance of content clear. It helps users scan a page and find key actions or information quickly.
 
-To create a production build, run `npm run build` from this folder.
+## 3. What is responsive design?
+
+Responsive design adapts a user interface to different screen sizes and device capabilities. It uses flexible layouts and appropriate breakpoints so content remains usable across devices.

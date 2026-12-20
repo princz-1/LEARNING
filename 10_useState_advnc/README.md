@@ -1,16 +1,13 @@
-# React + Vite
+# Advanced React State: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. When should you use a functional state updater?
 
-Currently, two official plugins are available:
+Use a functional updater when the next state depends on the previous state. React supplies the latest state value to the updater, avoiding reliance on a potentially stale value from a render.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. How should objects and arrays in state be updated?
 
-## React Compiler
+Treat state objects and arrays as immutable: create a new object or array that includes the intended changes, then pass it to the setter. This preserves predictable change detection and rendering.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. What is state batching?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+State batching groups multiple state updates so React can process them together and avoid unnecessary renders. React batches updates in many common event and asynchronous contexts.

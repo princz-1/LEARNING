@@ -1,16 +1,13 @@
-# React + Vite
+# API Requests: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What is an API?
 
-Currently, two official plugins are available:
+An API is a defined interface that allows software systems to communicate. A web API commonly exposes resources or operations over HTTP.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. What is the difference between GET and POST?
 
-## React Compiler
+GET is used to retrieve a representation of a resource and should not change server state. POST submits data for processing, often to create a resource or trigger an operation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. How should an application handle a failed API request?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+It should detect transport and HTTP errors, present an appropriate user-facing message, and provide recovery where possible. It should also account for loading states and avoid assuming every response succeeds.

@@ -1,16 +1,13 @@
-# React + Vite
+# React Router Fundamentals: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What is client-side routing?
 
-Currently, two official plugins are available:
+Client-side routing changes the view shown in a web application based on the URL without requesting a complete new HTML page for every navigation. The browser history and URL remain meaningful.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. What is the difference between a router link and a regular anchor?
 
-## React Compiler
+A router link performs in-app navigation through the client-side router, usually avoiding a full document reload. A regular anchor performs standard browser navigation and may load a new document.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. Why should routes be tied to URLs?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+URL-based routes make views addressable, shareable, and compatible with browser history. They allow users to navigate directly to a page or return to it later.

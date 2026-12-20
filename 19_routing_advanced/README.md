@@ -1,16 +1,13 @@
-# React + Vite
+# Advanced Routing: Interview Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. What are nested routes?
 
-Currently, two official plugins are available:
+Nested routes represent a hierarchy of pages, where a child route is displayed within a parent route's layout. They help share common structure across related pages.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. What are dynamic route parameters?
 
-## React Compiler
+Dynamic route parameters are values embedded in a URL path, such as an item identifier. A route can read them to determine which resource or view to display.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. What is a 404 route?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A 404 or catch-all route handles URLs that do not match any known route. It gives users a clear not-found experience rather than leaving them on a blank or broken page.
