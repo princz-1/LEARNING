@@ -1,0 +1,13 @@
+import { useState } from "react"
+import Navbar from './components/navbar'
+const App = () => {
+  const [theme, setTheme] = useState('light')
+  return (
+    <div>
+      <h1>The theme is {theme}</h1>
+      <Navbar theme = {theme} setTheme = {setTheme}/>
+    </div>
+  )
+}
+
+export default App
