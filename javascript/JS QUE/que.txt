@@ -1,0 +1,62 @@
+Here is a collection of 100 JavaScript questions divided into groups of 10, based on topics 1 to 8, with increasing complexity. 
+
+[1]. Basic console using (10 questions)
+
+1. Log your name and favorite hobby to the console. 
+Solution :- console.log("Prince Panchal", "I like to to learning and coding")
+
+
+2. Perform and log the result of 45 * 2 - 10. 
+Solution :- console.log(45 * 2 - 10)
+let a = 45
+let b = 2
+let c = 10
+console.log("Recommend :- ",(a * b) - c);
+
+
+3. Use console.log(), to display the current year.
+Solution :- const newdate = new Date()
+console.log(newdate.getFullYear())
+
+
+4. Create two variables for first and last name. Concatenate and log them. 
+Solution :- let Name  = "Prince"
+let username = "Panchal"
+console.log(`${Name} ${username}`);
+
+
+5. Track the value of a variable by logging it before and after updating.
+Solution :- let a  = 5;
+console.log(++a);
+a = 10
+console.log(a);
+
+
+6. Use `console.error()` to simulate an error message. 
+Solution :- console.error("Data Not Found!");
+
+
+7. Log the square of the number 12 to the console. 
+Solution :- console.log(12*12);
+
+
+8. Print the type of a variable holding the value `true`. 
+Solution :- let a  = true
+console.log(typeof a);
+
+
+9. Create a variable holding your age and log whether it's greater than 18. 
+Solution :- let age  = 14
+if (age >= 18) console.log(age);
+
+
+10. Note the result of 100/0 and observe the output. 
+solution :- console.log(100/0); // Result :- infinity
+
+================================================================
+
+[2]. Variable and data types (10 questions) 
+
+11.  
+
+
