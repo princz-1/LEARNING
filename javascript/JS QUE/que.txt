@@ -57,6 +57,279 @@ solution :- console.log(100/0); // Result :- infinity
 
 [2]. Variable and data types (10 questions) 
 
-11.  
+
+11.  Declare a variable using `let` and log its value. 
+Solution :- let a = 23
+console.log(a);
+
+
+12. Create a constant to store the value of PI and log it. 
+Solution :- const PI = Math.PI
+console.log(PI);
+
+
+13. Reassign a value to a variable declared with `let` and log the result. 
+Solution :- let a  = 23
+a = 20 
+console.log(a);
+
+
+14. Check the type of `null` and log it. 
+Solution :- console.log(typeof null); // always Object  
+
+
+15. Create a variable with a number as a string (example: "25") and log its type. 
+Solution :- let a  = "25"
+console.log(typeof a); // string
+
+
+16. Use `type` to check the type of a boolean variable. 
+Solution :- let a  = true
+console.log(typeof a); // Boolean
+
+
+17. Create three variables of type string, number, and boolean, and log their values. 
+Solution :- let num  = 23
+let name = "Prince"
+let online = true
+console.log(num, name, online);
+
+
+18. Declare a variable without assigning a value log its type. 
+Solution :- let a 
+console.log(a); //undefined
+
+
+19. Create a variable with `undefined` and log its type. 
+Solution :- let a  = undefined
+console.log(typeof a);
+
+
+20. Use `const` to create an array. Try to reassign the array and observe the error. 
+Solution :- const a = [10,20,30]
+a = [20,30,40]
+console.log(a); //Assignment to constant variable.
+
+=============================================================
+
+[3]. Loops (10 questions) 
+
+21. Write a for loop to print numbers from 1 to 50. 
+Solution :- for(let i = 1; i <= 50; i++){
+    console.log(i);
+}
+
+
+22. Use a while loop to sum the numbers from 1 to 10. 
+Solution :- let i = 1;
+let sum = 0;
+while(i<=10){
+    sum += i
+    i++
+}
+console.log(sum);
+
+
+23. Create a for loop to log each character of the string "JavaScript". 
+Solution :- let str = "JavaScript"
+for(let character of str){
+    console.log(character);
+}
+
+
+24. Write a for loop that skips even numbers between 1 and 20. 
+Solution :- for(let i = 1; i <= 20; i++){
+    if(i%2 !== 0){
+        console.log(i);
+    }
+}
+
+
+25. Use a do While loop to log number from 5 to 1 
+Solution :- let i = 5;
+do{
+    console.log(i);
+    i--;
+}while(i>0)
+
+
+26. Create a for loop that calculates the factorial of 5. 
+Solution :- let fact = 1;
+for(let i = 5; i>=1; i--){
+    fact *= i;
+}
+console.log(fact);
+
+
+27. Write a nested loop to print a 3x3 grid of numbers. 
+Solution :- let hold = 1
+for(let i = 1; i<4; i++){
+    let str = "";
+    for(let j = 1; j<4; j++){
+        str += `${hold} `;
+        hold++;
+    }
+    console.log(str);
+}
+
+
+28. Use a for loop to reverse an array [1, 2, 3, 4]. 
+Solution :- let arr = [1,2,3,4,5];
+for(let i = 0; i < Math.floor(arr.length/2); i++){
+    let temp = arr[i];
+    arr[i] = arr[arr.length-1-i];
+    arr[arr.length-i-1] = temp;
+}   
+console.log(arr);
+
+
+29. Write a while loop that logs numbers from 1 to 100 divisible by 5. 
+Solution :- let num = 1;
+while(num<=100){
+    if(num%5 === 0) console.log(num);
+    num++;   
+}
+
+
+30. Use a `for-in` loop to iterate over an object and log its key. 
+Solution :-let obj = {
+    name    : "Prince",
+    email   : "prince@gmail.com",
+    age     : 21
+}
+for(let key in obj){
+    console.log(key);   
+}
+
+============================================================
+
+[4]. Arrange (10 questions)
+
+31. Create an array of your top five favorite movies and log it. 
+Solution :-let movie = ["Rayaman", "I'm Game", "Mirzapur", "Dhurandhar"]
+movie.forEach(function(){
+    console.loog(arr)
+})
+
+
+32. Find and log the second element of an array. 
+Solution :- let arr = [10, 20, 30, 40, 50];
+console.log(arr[1]);
+
+
+33. Add two new elements to the start of an array using `.unshift`. 
+Solution :- let  num = [2,3,4,5];
+num.unshift(0)
+num.unshift(1)
+console.log(num);
+
+
+34. Remove the last element of an array and log the updated array. 
+Solution :- let arr = [1,2,3,4,5,6];
+arr.pop()
+console.log(arr);
+
+
+35. Use `.slice()` to extract the first three elements of an array. 
+Solution :- let arr = [1,2,3,4,5]
+console.log(arr.slice(0,3));
+
+
+36. Find the index of a specific element in an array using `.indexOf()`. 
+Solution :- let arr = [1,2,3,4,5,6]
+console.log(arr.indexOf(6)); // 5th Index
+
+
+37. Check if a value exists in an array using `.includes()`. 
+Solution :- let arr  = [1,2,3,4,5]
+console.log(arr.includes(4)); // True 
+
+
+38. Combine two arrays, [1, 2] and [3, 4] using `.concat()`. 
+Solution :- let arr1 = [1,2]
+let arr2 = [3,4]
+console.log(arr1.concat(arr2));
+
+
+39. Sort an array of numbers `[5, 2, 9, 1]` in ascending order. 
+Solution :-let arr = [5, 2, 9, 1];
+for(let j = 0; j < arr.length - 1; j++){
+    for(let i = 0; i < arr.length - j - 1; i++){
+        if(arr[i] > arr[i+1]){
+            let temp = arr[i];
+            arr[i] = arr[i + 1];
+            arr[i + 1] = temp;
+        }
+    }
+}
+console.log(arr);
+
+
+40. Write a program that creates a copy of an array without mutating the original. 
+Solution :- let arr = [5, 2, 9, 1];
+let arr2 = []
+arr.forEach(function(value){
+    arr2.push(value)
+})
+console.log(arr2);
+
+
+======================================================================
+
+[5]. Functions (10 questions) 
+
+41. Write a function to check if a number is odd or even. 
+Solution :- function check(num){
+    if(num%2===0){
+        console.log("Even");
+    }else{
+        console.log("Odd"); 
+    }
+}
+check(12)
+
+
+42. Create a function to calculate the area of a circle with a given radius. 
+Solution :- function area(r){
+    return Math.PI * r * r
+}
+console.log(area(20));
+
+
+43. Write a function that accepts an array and returns the sum of its elements. 
+Solution :- function sumOfArr(arr){
+    let sum = 0 
+    arr.forEach(function(v){
+        sum = sum + v;
+    })
+    return sum
+}
+console.log(sumOfArr([1,2,3,4,5,6,7,8,9,10]));
+
+
+44. Create a function that checks if a string starts with a specific character. 
+Solution :- function checker(str, char){
+    return str.toLowerCase().startsWith(char.toLowerCase())
+}
+console.log(checker("Prince", "P")); // True
+
+
+45. Write a function to find the maximum of two numbers. 
+Solution :- 
+
+
+
+46. Create a function that takes a number and returns its factorial. 
+Solution :- 
+
+
+47. Write a function that accepts a string and returns its reverse. 
+Solution :- 
+
+
+
+
+
+
 
 
