@@ -278,6 +278,7 @@ console.log(arr2);
 
 [5]. Functions (10 questions) 
 
+
 41. Write a function to check if a number is odd or even. 
 Solution :- function check(num){
     if(num%2===0){
@@ -315,21 +316,57 @@ console.log(checker("Prince", "P")); // True
 
 
 45. Write a function to find the maximum of two numbers. 
-Solution :- 
+Solution :- function max(a,b){
+    if(a>b) return a;
+    else if(a<b) return b;
+    else return "Equal"
+}
+console.log(max(1,2))
 
 
 
 46. Create a function that takes a number and returns its factorial. 
-Solution :- 
+Solution :- function getFact(num){
+    let fct = 1;
+    for(var i = 1; i<=num; i++){
+        fct = fct * i
+    }
+    return fct;
+}
+console.log(getFact(5))
 
 
 47. Write a function that accepts a string and returns its reverse. 
-Solution :- 
+Solution :- function abcd(value){
+    return value.split("").reverse().join("");
+}
+console.log(abcd("Prince"));
+
+
+48. Create a function to find the largest number in an array. 
+Solution :- function abcd(arr){
+    let max = 0;
+    for(let i = 1; i<arr.length; i++){
+        if(arr[i]>arr[max]){
+            max = i;
+        }
+    }
+    return arr[max]
+}
+console.log(abcd([1,2,13,4,5,6,7]));
+
+
+49. Write a function that converts a string to kebab case (example: "Hello world" → "hello-world"). 
+Solution :- function low(value){
+    return value.split(' ').join('-')
+}
+console.log(low("Prince Panchal"));
 
 
 
-
-
-
-
-
+50. Create a function that logs "Hello World" every time it is called. 
+Solution :- function hlo(){
+    console.log("Hello");   
+}
+hlo()
+hlo()
